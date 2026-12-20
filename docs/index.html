@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-goals — iStar 2.0, GRL (ITU-T Z.151) &amp; KAOS Goal Models for LaTeX &amp; TikZ</title>
+  <meta name="description" content="Goal-Oriented Requirements Engineering (GORE) diagrams — iStar 2.0, ITU-T Z.151 GRL, and KAOS — for LaTeX and TikZ over modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-goals/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-goals/pt/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="favicon.svg" alt="modeltex-goals icon">
+        <span>ModelTeX<span class="suffix">-goals</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#quickref">Quick Reference</a>
+        <a href="#references">References</a>
+        <a href="https://github.com/xexeo/ModelTeX-goals">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page"><span class="flag flag-us"></span>EN</a>
+          <a href="pt/"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="logo.svg" alt="modeltex-goals logo"></div>
+        <div class="badges">
+          <span class="badge">In development · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">iStar 2.0 · ITU-T Z.151 GRL · KAOS</span>
+          <span class="badge">pdfLaTeX &amp; LuaLaTeX</span>
+        </div>
+        <h1>iStar 2.0, GRL &amp; KAOS goal models in LaTeX &amp; TikZ</h1>
+        <p class="lead">Model stakeholder intentions, softgoals/qualities, tasks, resources, actor boundaries, social dependencies, contributions, and KAOS goal/obstacle refinements in LaTeX and TikZ over <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-goals">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (soon)</a>
+          <a class="btn btn-secondary" href="#quickref">Quick Reference</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Planned Architecture &amp; Three GORE Profiles</h2>
+        <p class="sec-sub">Currently in active implementation following the ModelTeX literate programming standard (<code>modeltex-goals.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">iStar 2.0</span>
+            <h3>Strategic Rationale &amp; Dependencies</h3>
+            <p>Actors (General, Role, Agent), dashed Actor Boundaries, Goals (pills), Qualities (clouds), Tasks (hexagons), Resources, AND/OR refinements, contributions, and <code>—D→</code> social dependencies.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">ITU-T Z.151 GRL</span>
+            <h3>Goal-Oriented Requirement Language</h3>
+            <p>Goals, Softgoals, Tasks, Resources, Beliefs, weighted contribution links (<code>Make</code>, <code>Help</code>, <code>Hurt</code>, <code>Break</code>), and decomposition links.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">KAOS Profile</span>
+            <h3>Goals, Obstacles &amp; Agents</h3>
+            <p>Parallelogram Goals &amp; Requirements, inverted Obstacles, Agents, Operations, AND/OR refinement junctions, operationalization, and conflict links — plus pure B&amp;W <code>[monochrome]</code> mode.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Quick Reference (Planned API)</h2>
+        <p class="sec-sub">Environment: <code>\begin{goaldiagram}[options] ... \end{goaldiagram}</code>. Final command reference and compiled examples will be published with <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">References, Standards &amp; Tools</h2>
+        <p class="sec-sub">Normative specifications, primary GORE literature, and open modeling tools.</p>
+        <ul>
+          <li><a href="https://www.itu.int/rec/T-REC-Z.151" target="_blank" rel="noopener">ITU-T Recommendation Z.151 — User Requirements Notation (URN / GRL)</a></li>
+          <li><a href="https://doi.org/10.48550/arXiv.1605.07767" target="_blank" rel="noopener">Dalpiaz, F., Franch, X., &amp; Horkoff, J. (2016). iStar 2.0 Language Guide (DOI: 10.48550/arXiv.1605.07767)</a></li>
+          <li><a href="https://doi.org/10.1109/ISRE.1997.566873" target="_blank" rel="noopener">Yu, E. S. K. (1997). Towards Modelling and Reasoning Support for Early-Phase Requirements Engineering. ISRE '97 (DOI: 10.1109/ISRE.1997.566873)</a></li>
+          <li><a href="https://doi.org/10.1016/0167-6423(93)90021-G" target="_blank" rel="noopener">Dardenne, A., van Lamsweerde, A., &amp; Fickas, S. (1993). Goal-Directed Requirements Acquisition (KAOS). Science of Computer Programming (DOI: 10.1016/0167-6423(93)90021-G)</a></li>
+          <li><a href="https://www.cin.ufpe.br/~jhcp/pistar/" target="_blank" rel="noopener">piStar — Online iStar 2.0 Goal Modeling Tool</a></li>
+          <li><a href="https://jucmnav.softwareengineering.ca/" target="_blank" rel="noopener">jUCMNav — Eclipse Modeling Tool for URN / GRL</a></li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
