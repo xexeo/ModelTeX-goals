@@ -20,8 +20,10 @@
       </a>
       <nav class="nav-links">
         <a href="#overview">Overview</a>
+        <a href="#examples">Examples</a>
         <a href="#quickref">Quick Reference</a>
         <a href="#references">References</a>
+        <a href="manual.pdf">Manual PDF</a>
         <a href="https://github.com/xexeo/ModelTeX-goals">GitHub</a>
         <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
         <span class="lang-switch" aria-label="Language">
@@ -37,16 +39,16 @@
       <div class="wrap">
         <div class="hero-logo-wrap"><img class="hero-logo" src="logo.svg" alt="modeltex-goals logo"></div>
         <div class="badges">
-          <span class="badge">In development · v0.1.0-dev</span>
-          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge stable">v0.1.0 · OMG DD 1.1</span>
           <span class="badge">iStar 2.0 · ITU-T Z.151 GRL · KAOS</span>
           <span class="badge">pdfLaTeX &amp; LuaLaTeX</span>
+          <span class="badge">LPPL 1.3c</span>
         </div>
         <h1>iStar 2.0, GRL &amp; KAOS goal models in LaTeX &amp; TikZ</h1>
-        <p class="lead">Model stakeholder intentions, softgoals/qualities, tasks, resources, actor boundaries, social dependencies, contributions, and KAOS goal/obstacle refinements in LaTeX and TikZ over <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <p class="lead">Model stakeholder intentions, softgoals/qualities, tasks, resources, actor boundaries, social dependencies, contributions, and KAOS goal/obstacle refinements in LaTeX and TikZ over <code>modeltex-base</code> (OMG DD 1.1), with built-in pure black-and-white <code>[monochrome]</code> output for academic publications.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-goals">GitHub</a>
-          <a class="btn btn-secondary" href="#overview">Manual (soon)</a>
+          <a class="btn btn-secondary" href="manual.pdf">Manual (PDF)</a>
           <a class="btn btn-secondary" href="#quickref">Quick Reference</a>
           <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
         </div>
@@ -55,32 +57,84 @@
 
     <section class="alt" id="overview">
       <div class="wrap">
-        <h2 class="sec-title">Planned Architecture &amp; Three GORE Profiles</h2>
-        <p class="sec-sub">Currently in active implementation following the ModelTeX literate programming standard (<code>modeltex-goals.dtx</code>).</p>
+        <h2 class="sec-title">Complete GORE Vocabulary over OMG DD 1.1</h2>
+        <p class="sec-sub">Generated from a single 4-phase literate source (<code>modeltex-goals.dtx</code>) with a 5-test executable verification suite; strictly distinct from enterprise motivation (<code>modeltex-bmm</code>), design rationale (<code>modeltex-ibis</code>), and assurance cases (<code>modeltex-sacm</code>).</p>
         <div class="cards-3">
           <article class="card">
             <span class="pill-tag">iStar 2.0</span>
             <h3>Strategic Rationale &amp; Dependencies</h3>
-            <p>Actors (General, Role, Agent), dashed Actor Boundaries, Goals (pills), Qualities (clouds), Tasks (hexagons), Resources, AND/OR refinements, contributions, and <code>—D→</code> social dependencies.</p>
+            <p>Actors (General, <code>role</code>, <code>agent</code>), dashed <code>\GoalBoundary</code> containers, pill <code>\GoalNode</code>, cloud <code>\SoftgoalNode</code>, hexagon <code>\TaskNode</code>, <code>\ResourceNode</code>, AND/OR refinements, contribution pills, and <code>—D→</code> social dependencies.</p>
           </article>
           <article class="card">
             <span class="pill-tag">ITU-T Z.151 GRL</span>
             <h3>Goal-Oriented Requirement Language</h3>
-            <p>Goals, Softgoals, Tasks, Resources, Beliefs, weighted contribution links (<code>Make</code>, <code>Help</code>, <code>Hurt</code>, <code>Break</code>), and decomposition links.</p>
+            <p>Goals, Softgoals, Tasks, Resources, oval <code>\BeliefNode</code> elements, dotted <code>\GoalQualify</code> links, and bordered contribution badges (<code>Make</code>, <code>Help</code>, <code>Hurt</code>, <code>Break</code>).</p>
           </article>
           <article class="card">
             <span class="pill-tag">KAOS Profile</span>
             <h3>Goals, Obstacles &amp; Agents</h3>
-            <p>Parallelogram Goals &amp; Requirements, inverted Obstacles, Agents, Operations, AND/OR refinement junctions, operationalization, and conflict links — plus pure B&amp;W <code>[monochrome]</code> mode.</p>
+            <p>Right-slanted <code>\KAOSGoal</code> &amp; thick-bordered <code>requirement</code> parallelograms, left-slanted <code>\KAOSObstacle</code> (dashed in <code>monochrome</code>), <code>\KAOSAgent</code>, <code>\KAOSOperation</code>, and AND/OR <code>\KAOSJunction</code> nodes.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="quickref">
+    <section id="examples">
       <div class="wrap">
-        <h2 class="sec-title">Quick Reference (Planned API)</h2>
-        <p class="sec-sub">Environment: <code>\begin{goaldiagram}[options] ... \end{goaldiagram}</code>. Final command reference and compiled examples will be published with <code>v0.1.0</code>.</p>
+        <h2 class="sec-title">Rendered GORE Examples</h2>
+        <p class="sec-sub">Compiled directly from the standalone sources in <code>examples/</code> and verified on both pdfLaTeX and LuaLaTeX.</p>
+        <div class="cards-2">
+          <article class="card">
+            <span class="pill-tag">iStar 2.0 / GRL</span>
+            <h3>Strategic Rationale &amp; Social Dependency</h3>
+            <div class="fig"><img src="ex-istar-sr.png" alt="iStar 2.0 Strategic Rationale diagram with Actor Boundary, Goals, Cloud Quality, Hexagon Tasks, Resource, Contributions, and Social Dependency"></div>
+          </article>
+          <article class="card">
+            <span class="pill-tag">KAOS</span>
+            <h3>Goal &amp; Obstacle Refinement</h3>
+            <div class="fig"><img src="ex-kaos.png" alt="KAOS Goal and Obstacle Refinement diagram with parallelograms, inverted obstacle, refinement junction, agent, and operation"></div>
+          </article>
+          <article class="card wide">
+            <span class="pill-tag">Monochrome · Print-Ready</span>
+            <h3>Pure Black-and-White GRL / iStar Model (<code>\begin{goaldiagram}[monochrome]</code>)</h3>
+            <div class="fig"><img src="ex-monochrome.png" alt="Pure black-and-white monochrome GRL and iStar goal model diagram"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Quick Reference (v0.1.0)</h2>
+        <p class="sec-sub">Environment: <code>\begin{goaldiagram}[options] ... \end{goaldiagram}</code> (supports <code>name=</code>, <code>monochrome</code>, and TikZ keys). Every shape and connector honors <code>\ModelTeXSetStyle</code> and <code>shared style=</code>.</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">iStar 2.0 &amp; GRL Nodes</span>
+            <h3>Actors &amp; Intentions</h3>
+            <p><code>\GoalActor[role|agent]{id}{text}</code><br><code>\GoalBoundary{id}{title}{members}</code><br><code>\GoalNode{id}{text}</code><br><code>\SoftgoalNode{id}{text}</code><br><code>\TaskNode{id}{text}</code><br><code>\ResourceNode{id}{text}</code><br><code>\BeliefNode{id}{text}</code></p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">KAOS Nodes</span>
+            <h3>Goals, Obstacles &amp; Agents</h3>
+            <p><code>\KAOSGoal[requirement]{id}{text}</code><br><code>\KAOSObstacle{id}{text}</code><br><code>\KAOSAgent{id}{text}</code><br><code>\KAOSOperation{id}{text}</code><br><code>\KAOSJunction[filled]{id}{text}</code></p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Connectors</span>
+            <h3>iStar / GRL &amp; KAOS Links</h3>
+            <p><code>\GoalRefine[and|or]{s}{d}{lbl}</code><br><code>\GoalContribute{s}{d}{Make|Help|...}</code><br><code>\GoalDepend{s}{d}{lbl}</code><br><code>\GoalNeededBy{s}{d}{lbl}</code><br><code>\GoalQualify{s}{d}{lbl}</code><br><code>\KAOSRefines</code> · <code>\KAOSObstructs</code><br><code>\KAOSOperationalizes</code> · <code>\KAOSAssigns</code></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="wrap">
+        <h2 class="sec-title">Build &amp; Verify</h2>
+        <p class="sec-sub">Requires <code>modeltex-base</code> v0.6.5+. Extract the package and 5-test suite from <code>modeltex-goals.dtx</code>:</p>
+        <pre><code>latex modeltex-goals.ins
+pdflatex -halt-on-error modeltex-goals-tests.tex
+lualatex -halt-on-error modeltex-goals-tests.tex
+lualatex -halt-on-error modeltex-goals.dtx</code></pre>
       </div>
     </section>
 
@@ -89,10 +143,11 @@
         <h2 class="sec-title">References, Standards &amp; Tools</h2>
         <p class="sec-sub">Normative specifications, primary GORE literature, and open modeling tools.</p>
         <ul>
-          <li><a href="https://www.itu.int/rec/T-REC-Z.151" target="_blank" rel="noopener">ITU-T Recommendation Z.151 — User Requirements Notation (URN / GRL)</a></li>
+          <li><a href="https://www.itu.int/rec/T-REC-Z.151" target="_blank" rel="noopener">ITU-T Recommendation Z.151 (2018) — User Requirements Notation (URN / GRL)</a> (no DOI).</li>
           <li><a href="https://doi.org/10.48550/arXiv.1605.07767" target="_blank" rel="noopener">Dalpiaz, F., Franch, X., &amp; Horkoff, J. (2016). iStar 2.0 Language Guide (DOI: 10.48550/arXiv.1605.07767)</a></li>
           <li><a href="https://doi.org/10.1109/ISRE.1997.566873" target="_blank" rel="noopener">Yu, E. S. K. (1997). Towards Modelling and Reasoning Support for Early-Phase Requirements Engineering. ISRE '97 (DOI: 10.1109/ISRE.1997.566873)</a></li>
           <li><a href="https://doi.org/10.1016/0167-6423(93)90021-G" target="_blank" rel="noopener">Dardenne, A., van Lamsweerde, A., &amp; Fickas, S. (1993). Goal-Directed Requirements Acquisition (KAOS). Science of Computer Programming (DOI: 10.1016/0167-6423(93)90021-G)</a></li>
+          <li>van Lamsweerde, A. (2009). <em>Requirements Engineering: From System Goals to UML Models to Software Specifications</em>. Wiley (no DOI).</li>
           <li><a href="https://www.cin.ufpe.br/~jhcp/pistar/" target="_blank" rel="noopener">piStar — Online iStar 2.0 Goal Modeling Tool</a></li>
           <li><a href="https://jucmnav.softwareengineering.ca/" target="_blank" rel="noopener">jUCMNav — Eclipse Modeling Tool for URN / GRL</a></li>
           <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
